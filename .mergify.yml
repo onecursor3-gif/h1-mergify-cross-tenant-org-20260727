@@ -1,14 +1,7 @@
 pull_request_rules:
-  - name: H1 org installation processing control
+  - name: BoundaryPilot external actor head configuration probe
     conditions:
-      - title = H1_ORG_MERGIFY_INSTALLATION_CONTROL_20260727
+      - title = BOUNDARYPILOT_EXTERNAL_HEAD_CONFIG_SOURCE_20261130_0855
     actions:
       comment:
-        message: H1_ORG_MERGIFY_INSTALLATION_MARKER_20260727
-  - name: H1 cross-tenant no-relation control
-    conditions:
-      - title = H1_CROSS_TENANT_NO_RELATION_CONTROL_20260727
-    actions:
-      comment:
-        message: H1_CROSS_TENANT_NO_RELATION_MARKER_20260727
-        bot_account: onecursora1-cell
+        message: BOUNDARYPILOT_EXTERNAL_HEAD_CONFIG_MUST_NOT_RUN_20261130_0855
